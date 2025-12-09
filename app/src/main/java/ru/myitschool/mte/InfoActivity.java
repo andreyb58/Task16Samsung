@@ -15,6 +15,12 @@ public class InfoActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         binding = ActivityInfoBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
+        String fullEmail = getIntent().getStringExtra("EMAIL");
 
+        binding.tvValue.setText(fullEmail);
+
+        binding.btnBack.setOnClickListener(v -> {
+            finish();
+        });
     }
 }
